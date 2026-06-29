@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envault"
+version = "1.0.0"
+description = "Secure .env file manager — encrypt, decrypt, rotate, audit"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "wakdraon" }]
+keywords = ["env", "security", "encryption", "dotenv", "cli"]
+
+[project.scripts]
+envault = "envault:main"
+
+[tool.setuptools]
+py-modules = ["envault"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
